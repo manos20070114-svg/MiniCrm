@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MiniCrm.Api/MiniCrm.Api.csproj" Id="17dcc907-ca44-47a1-8e2c-8405c2dcdc24" />
+  <Project Path="MiniCrm.Application/MiniCrm.Application.csproj" Id="e5a2a6c0-265f-4f5e-8ef5-08bf2638cdc4" />
+  <Project Path="MiniCrm.Domain/MiniCrm.Domain.csproj" Id="85947815-43e0-4fed-a1e9-6fb1aae38188" />
+  <Project Path="MiniCrm.Infrastructure/MiniCrm.Infrastructure.csproj" Id="9cf9c5b2-5498-4068-8ca7-1af3b2a92cda" />
+  <Project Path="MiniCrm.Tests/MiniCrm.Tests.csproj" />
+</Solution>
